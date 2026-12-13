@@ -29,3 +29,8 @@ function answer(name,i,j,btn){
  else{btn.classList.add("wrong");fb.textContent="Belum tepat, coba lagi ya."}
 }
 home();
+
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js");
+let installPrompt;const installBtn=document.getElementById("install");
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();installPrompt=e;installBtn.hidden=false});
+installBtn.addEventListener("click",async()=>{if(!installPrompt)return;installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;installBtn.hidden=true});
