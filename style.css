@@ -1,0 +1,8 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:linear-gradient(180deg,#fef3c7,#eff6ff);color:#1f2937}
+header{text-align:center;padding:36px 18px 10px}h1{font-size:clamp(34px,6vw,56px);margin:0}nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px}
+button{border:0;border-radius:999px;padding:12px 18px;font-weight:800;cursor:pointer;background:white;box-shadow:0 4px 14px #0001}.active{background:#f59e0b;color:white}button:disabled{opacity:.55;cursor:not-allowed}
+main{width:min(1100px,94%);margin:auto;padding:20px 0 50px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:white;border-radius:24px;padding:24px;box-shadow:0 12px 30px #0001}.emoji{font-size:58px}.card h2{margin:10px 0}.card button,.primary{background:#2563eb;color:white;width:100%}
+.lesson{background:white;border-radius:28px;padding:30px;box-shadow:0 12px 30px #0001}.visual{font-size:clamp(70px,14vw,130px);text-align:center;background:#fffbeb;border-radius:24px;padding:24px}
+.options{display:grid;gap:12px;margin:20px 0}.options button{text-align:left;font-size:18px}.correct{background:#dcfce7!important}.wrong{background:#fee2e2!important}
+#feedback{font-weight:800;font-size:20px;min-height:30px}footer{text-align:center;padding:24px;color:#6b7280}
